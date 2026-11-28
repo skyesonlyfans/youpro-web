@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouPro Web — Install</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 28px 20px 48px; background: #0b0b0f; color: #f2f2f7; }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  .sub { color: #a1a1aa; margin: 0 0 28px; line-height: 1.45; }
+  a.btn { display: block; text-align: center; text-decoration: none; font-size: 19px; font-weight: 600;
+          padding: 18px 16px; border-radius: 14px; margin: 0 0 14px; }
+  a.primary { background: #e62117; color: #fff; }
+  a.secondary { background: #1c1c22; color: #f2f2f7; border: 1px solid #33333c; }
+  .note { color: #a1a1aa; font-size: 14px; line-height: 1.55; }
+  ol { color: #d4d4d8; line-height: 1.6; padding-left: 20px; }
+  code { color: #fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>YouPro Web</h1>
+  <p class="sub">YouTube on the web, as a full-screen home-screen app for iOS. This is a configuration
+  profile — it does not modify the YouTube app, and it is not YouTube Premium.</p>
+
+  <a class="btn primary" href="YouProWeb.mobileconfig">Install YouPro Web</a>
+  <a class="btn secondary" href="YouProWeb-DNS-Optional.mobileconfig">Install Optional DNS Profile</a>
+  <a class="btn secondary" href="youpro-web.user.js">Companion Userscript (SponsorBlock etc.)</a>
+
+  <h2>After tapping Install</h2>
+  <ol>
+    <li>Safari asks <em>“This website is trying to download a configuration profile”</em> — tap <strong>Allow</strong>.</li>
+    <li>Open <strong>Settings</strong> — tap <strong>Profile Downloaded</strong> near the top.</li>
+    <li>Tap <strong>YouPro Web</strong>, then <strong>Install</strong> (top right), enter your passcode, tap Install again.</li>
+    <li>The <strong>YouPro Web</strong> icon appears on your Home Screen.</li>
+  </ol>
+
+  <p class="note">The main profile only adds that Web Clip icon for m.youtube.com. The optional DNS
+  profile (AdGuard DNS-over-HTTPS) blocks ad/tracker domains elsewhere — it cannot block YouTube
+  in-stream video ads, which are served from the same domains as the videos. Both profiles are
+  unsigned and removable any time in Settings → General → VPN &amp; Device Management.
+  Full details in the <a href="https://github.com/skyesonlyfans/youpro-web" style="color:#8ab4ff">repo README</a>.</p>
+</main>
+</body>
+</html>

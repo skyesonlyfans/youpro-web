@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>YouPro Web - Optional DNS</string>
+	<key>PayloadDescription</key>
+	<string>OPTIONAL: Encrypted DNS (AdGuard DoH) for tracker/ad-domain blocking in Safari and apps. This does NOT block YouTube in-stream video ads - YouTube serves those from the same domains as the video itself. Remove this profile if any app or network breaks.</string>
+	<key>PayloadIdentifier</key>
+	<string>com.skye.youproweb.dns</string>
+	<key>PayloadOrganization</key>
+	<string>Skye</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>7BD66110-E7F5-40B8-BE18-C61F7C299837</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadIdentifier</key>
+			<string>com.skye.youproweb.dns.settings</string>
+			<key>PayloadUUID</key>
+			<string>9A687AF1-A5B3-4B1C-8D50-049EE5EAE3B9</string>
+			<key>PayloadDisplayName</key>
+			<string>AdGuard DNS over HTTPS</string>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerURL</key>
+				<string>https://dns.adguard-dns.com/dns-query</string>
+			</dict>
+			<key>OnDemandRules</key>
+			<array>
+				<dict>
+					<key>Action</key>
+					<string>EvaluateConnection</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

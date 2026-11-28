@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>YouPro Web</string>
+	<key>PayloadDescription</key>
+	<string>Adds YouPro Web to your Home Screen: YouTube web (m.youtube.com) as a full-screen web clip. This does NOT modify the YouTube app, inject tweaks, block in-stream video ads, or grant Premium. See README for what is and is not possible on stock iOS.</string>
+	<key>PayloadIdentifier</key>
+	<string>com.skye.youproweb</string>
+	<key>PayloadOrganization</key>
+	<string>Skye</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>FE1F9B41-F573-421E-8A94-9CBB7D8B8627</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadIdentifier</key>
+			<string>com.skye.youproweb.webclip</string>
+			<key>PayloadUUID</key>
+			<string>870DE410-9251-40E0-98BC-0239FCF4398E</string>
+			<key>PayloadDisplayName</key>
+			<string>YouPro Web</string>
+			<key>URL</key>
+			<string>https://m.youtube.com/</string>
+			<key>Label</key>
+			<string>YouPro Web</string>
+			<key>FullScreen</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>IgnoreManifestScope</key>
+			<true/>
+		</dict>
+	</array>
+</dict>
+</plist>
