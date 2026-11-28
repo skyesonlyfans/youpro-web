@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>FullScreen</key>
+			<true/>
+			<key>IgnoreManifestScope</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>Label</key>
+			<string>SkyeTube</string>
+			<key>PayloadDisplayName</key>
+			<string>SkyeTube</string>
+			<key>PayloadIdentifier</key>
+			<string>com.skye.skyetube.webclip</string>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadUUID</key>
+			<string>0512D171-E432-4067-B3CC-67260B4F427C</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>URL</key>
+			<string>https://skyesonlyfans.github.io/youpro-web/skyetube/</string>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Adds SkyeTube to your Home Screen as a full-screen web app: an adless YouTube frontend hosted at https://skyesonlyfans.github.io/youpro-web/skyetube/. No app is installed and the YouTube app is not modified.</string>
+	<key>PayloadDisplayName</key>
+	<string>SkyeTube</string>
+	<key>PayloadIdentifier</key>
+	<string>com.skye.skyetube</string>
+	<key>PayloadOrganization</key>
+	<string>Skye</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>07FE36CB-F873-46C9-811C-7C0AEA26207E</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
