@@ -2,10 +2,84 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>FullScreen</key>
+			<true/>
+			<key>IgnoreManifestScope</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>Label</key>
+			<string>YouPro Web</string>
+			<key>PayloadDisplayName</key>
+			<string>YouPro Web</string>
+			<key>PayloadIdentifier</key>
+			<string>com.skye.youproweb.webclip</string>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadUUID</key>
+			<string>870DE410-9251-40E0-98BC-0239FCF4398E</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>URL</key>
+			<string>https://m.youtube.com/</string>
+		</dict>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>94.140.14.14</string>
+					<string>94.140.15.15</string>
+					<string>2a10:50c0::ad1:ff</string>
+					<string>2a10:50c0::ad2:ff</string>
+				</array>
+				<key>ServerURL</key>
+				<string>https://dns.adguard-dns.com/dns-query</string>
+			</dict>
+			<key>OnDemandRules</key>
+			<array>
+				<dict>
+					<key>Action</key>
+					<string>EvaluateConnection</string>
+					<key>ActionParameters</key>
+					<array>
+						<dict>
+							<key>DomainAction</key>
+							<string>NeverConnect</string>
+							<key>Domains</key>
+							<array>
+								<string>captive.apple.com</string>
+								<string>*.local</string>
+							</array>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>Action</key>
+					<string>Connect</string>
+				</dict>
+			</array>
+			<key>PayloadDisplayName</key>
+			<string>YouPro AdBlock DNS (AdGuard DoH)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.skye.youproweb.dns.settings</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>9A687AF1-A5B3-4B1C-8D50-049EE5EAE3B9</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>YouPro Web home-screen app (m.youtube.com) PLUS system-wide AdBlock DNS (AdGuard filtering resolver over HTTPS, with valid on-demand connection rules). System-wide encrypted DNS via AdGuard's FILTERING resolver: blocks ad and tracker domains in Safari and apps at the DNS level. It cannot block YouTube in-stream video ads or ads served from the same domain as an app's own content (e.g. YouTube, Instagram, X) - no DNS or profile can, because those ads and the content share one domain. Remove this profile any time in Settings &gt; General &gt; VPN &amp; Device Management.</string>
 	<key>PayloadDisplayName</key>
 	<string>YouPro Web</string>
-	<key>PayloadDescription</key>
-	<string>Adds YouPro Web to your Home Screen: YouTube web (m.youtube.com) as a full-screen web clip. This does NOT modify the YouTube app, inject tweaks, block in-stream video ads, or grant Premium. See README for what is and is not possible on stock iOS.</string>
 	<key>PayloadIdentifier</key>
 	<string>com.skye.youproweb</string>
 	<key>PayloadOrganization</key>
@@ -15,31 +89,6 @@
 	<key>PayloadUUID</key>
 	<string>FE1F9B41-F573-421E-8A94-9CBB7D8B8627</string>
 	<key>PayloadVersion</key>
-	<integer>1</integer>
-	<key>PayloadContent</key>
-	<array>
-		<dict>
-			<key>PayloadType</key>
-			<string>com.apple.webClip.managed</string>
-			<key>PayloadVersion</key>
-			<integer>1</integer>
-			<key>PayloadIdentifier</key>
-			<string>com.skye.youproweb.webclip</string>
-			<key>PayloadUUID</key>
-			<string>870DE410-9251-40E0-98BC-0239FCF4398E</string>
-			<key>PayloadDisplayName</key>
-			<string>YouPro Web</string>
-			<key>URL</key>
-			<string>https://m.youtube.com/</string>
-			<key>Label</key>
-			<string>YouPro Web</string>
-			<key>FullScreen</key>
-			<true/>
-			<key>IsRemovable</key>
-			<true/>
-			<key>IgnoreManifestScope</key>
-			<true/>
-		</dict>
-	</array>
+	<integer>2</integer>
 </dict>
 </plist>
